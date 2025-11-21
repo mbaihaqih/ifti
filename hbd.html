@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Sayanggg</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background-color: #fffafc;
+      color: #4b3f3f;
+      overflow: hidden;
+    }
+    .slide {
+      display: none;
+      padding: 60px 20px;
+      text-align: center;
+      height: 100vh;
+      overflow-y: auto;
+      scroll-behavior: smooth;
+      box-sizing: border-box;
+    }
+    .active {
+      display: block;
+    }
+    h1 {
+      font-size: 1.8em;
+      color: #d88c9a;
+    }
+    p {
+      font-size: 1em;
+      max-width: 90%;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+    video {
+       width: 640px;
+      height: 360px;
+     }
+
+    img {
+      max-width: 200px;
+      margin: 20px auto;
+      display: block;
+    }
+    .btn {
+      background-color: #d88c9a;
+      color: white;
+      padding: 10px 24px;
+      border: none;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 25px;
+      margin-top: 30px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #fff;
+      color: #d88c9a;
+      border: 2px solid #d88c9a;
+    }
+    .letter {
+      background: #fff0f5;
+      padding: 20px;
+      border-radius: 15px;
+      margin-top: 30px;
+      animation: fadeIn 1s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="slide active" id="slide1">
+    <h1>🎉 Happy Birthday Sayanggg 🎉</h1>
+    <img src="https://happiestbday-mybf.netlify.app/1.gif" alt="Cute Icon">
+    <p>Hari ini hari yang special buat kamu, jadi aku nyiapin sesuatu buat kamu 💖</p>
+    <button class="btn" onclick="nextSlide('slide2')">lanjut</button>
+  </div>
+
+  <div class="slide" id="slide2">
+    <img src="https://happiestbday-mybf.netlify.app/2.gif" alt="Envelope">
+    <p>Cieeee udah makin tua aja.. inget yaa sekarang umur kamu udah 20 bukan teen lagi. jadi harus makin semangat✨</p>
+    <button class="btn" onclick="nextSlide('slide3')">lanjut lagi</button>
+  </div>
+
+  <div class="slide" id="slide3">
+    <img src="https://happiestbday-mybf.netlify.app/3.gif" alt="Heart Icon">
+    <p>kamu tau nggak? makin hari kamu makin cantik, aku bangga banget punya kamuuuu.. i love you sayanggg😍</p>
+    <button class="btn" onclick="nextSlide('slide4')"> lanjut </button>
+  </div>
+
+  <div class="slide" id="slide4">
+    <img src="https://happiestbday-mybf.netlify.app/4.gif" alt="Love Note">
+    <p>Oke oke, ini terakhir. Aku bikin sesuatu buat kamu 🎂</p>
+    <button class="btn" onclick="nextSlide('slide5')">Buka yaa...</button>
+  </div>
+
+  <div class="slide" id="slide5">
+    <img src="/Users/BAIHAQI/Documents/html/foto/sayang.jpg" alt="Love Note">
+    <h1>💌 DOA YANG TERBAIK BUAT KAMUUUU</h1>
+    <p>panjang umurnya sayanggg😍, semoga dilancarin rizkinya, di mudahin segala urusannya... dan semoga apa yang di seemogakan cepat tersemogakan.. all best wish for youu babee.. I LOVE YOUUU TO THE MOON AND BACK..💖</p>
+    <button class="btn" onclick="nextSlide('slide6')"> masih ada lagi yaa</button>
+  </div>
+
+  <div class="slide" id="slide6">
+    <video autoplay loop controls playsinline style="max-width: 80%; margin-bottom: 20px;">
+  <source src="/Users/BAIHAQI/Documents/html/vid/slide 6.mp4" type="video/mp4">
+  Browser kamu tidak mendukung video.
+</video>
+    <h1>💌 Surat Kecil Buat Kamu</h1>
+    <p style="height: 100px; overflow-y: auto;">Mungkin kita emang gabisa balik lagi kayak dulu.. tapi aku yakinn bangettt klo kita bisa tetep bareng sampe semuanya membaik.. aku tau belakangan ini kita sering berantem, kamu sering nggak mood, sering kesel dan aku juga klo kamu lagi kek gtu malah kesel balik.. aku minta maaf yah sayanggg aku gabisa kontrol emosi aku lagi kayak dulu.. nanti aku coba buat kontrol emosi aku lagi yahhh biar aku nggk kesel klo kmu lagi pengen ngeluarin unek-unek kamu... kamu tau nggak sih? aku ngerasa senenggg bangett klo kamu happy, kamu ceria, kamu ceritaa... tapi aku juga ngerasa sedihh banget klo kmu murunggg... klo kamu sedihhh.. klo kamu nggak mood...... makanyaaa aku minta ke kamu buat selalu happy yahhh.. klo ada yang bikin kamu sedih bilang caranya ke aku.. biar aku tau aku harus gimnaaa.. aku gabakal bosen ngucapin inii... I LOVE YOUU SAYANGGG... moga kita tetep barenggg yahhhh</p>
+    <button class="btn" onclick="nextSlide('slide7')"> Next </button>
+  </div>
+
+  <div class="slide" id="slide7">
+    <img src="/Users/BAIHAQI/Documents/html/foto/IFTI.jpg" alt="Surprise Image">
+    <div class="letter">
+      <h1> MET 20 AYANGGGGG..</h1>
+      <p>Terima kasih yaa kamu udah jadi diri kamu sendiri. Kamu bukan cuma spesial, kamu sangat sangat special buat aku, dengan adanya kamu bikin dunia aku lebih hangat, lebih berwarna.. dan tentunya lebih happyy. Selamat ulang tahun, sayang 🤍.. aku sayanggg bangett sama kamuuuuuu... I love youuu MET 20 AYANGGGGGG</p>
+    </div>
+  </div>
+
+  <script>
+    function nextSlide(id) {
+      document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
